@@ -1,0 +1,95 @@
+{
+  "version": 1,
+  "jobs": [
+    {
+      "id": "dc62f69f",
+      "name": "MathClaw Daily Summary",
+      "enabled": true,
+      "schedule": {
+        "kind": "cron",
+        "atMs": null,
+        "everyMs": null,
+        "expr": "0 22 * * *",
+        "tz": "UTC"
+      },
+      "payload": {
+        "kind": "agent_turn",
+        "message": "__mathclaw_daily_summary__",
+        "deliver": false,
+        "channel": null,
+        "to": null
+      },
+      "state": {
+        "nextRunAtMs": 1776204000000,
+        "lastRunAtMs": 1776117600001,
+        "lastStatus": "error",
+        "lastError": "'Session' object has no attribute 'session_key'",
+        "runHistory": [
+          {
+            "runAtMs": 1775858400001,
+            "status": "ok",
+            "durationMs": 34305,
+            "error": null
+          },
+          {
+            "runAtMs": 1775944800001,
+            "status": "error",
+            "durationMs": 107630,
+            "error": "'Session' object has no attribute 'session_key'"
+          },
+          {
+            "runAtMs": 1776031200001,
+            "status": "ok",
+            "durationMs": 36264,
+            "error": null
+          },
+          {
+            "runAtMs": 1776117600001,
+            "status": "error",
+            "durationMs": 118963,
+            "error": "'Session' object has no attribute 'session_key'"
+          }
+        ]
+      },
+      "createdAtMs": 1775793576545,
+      "updatedAtMs": 1776117718964,
+      "deleteAfterRun": false
+    },
+    {
+      "id": "df193844",
+      "name": "MathClaw Weekly Summary",
+      "enabled": true,
+      "schedule": {
+        "kind": "cron",
+        "atMs": null,
+        "everyMs": null,
+        "expr": "10 22 * * 5",
+        "tz": "UTC"
+      },
+      "payload": {
+        "kind": "agent_turn",
+        "message": "__mathclaw_weekly_summary__",
+        "deliver": false,
+        "channel": null,
+        "to": null
+      },
+      "state": {
+        "nextRunAtMs": 1776463800000,
+        "lastRunAtMs": 1775859000001,
+        "lastStatus": "ok",
+        "lastError": null,
+        "runHistory": [
+          {
+            "runAtMs": 1775859000001,
+            "status": "ok",
+            "durationMs": 60390,
+            "error": null
+          }
+        ]
+      },
+      "createdAtMs": 1775793576559,
+      "updatedAtMs": 1775859060391,
+      "deleteAfterRun": false
+    }
+  ]
+}

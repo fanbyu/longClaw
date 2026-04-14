@@ -1,0 +1,59 @@
+/* KaTeX math formula styling */
+.katex {
+  font-size: 1.1em;
+  line-height: 1.2;
+}
+
+.msg-bubble__markdown .katex-display {
+  margin: 0.8em 0;
+  overflow-x: auto;
+  overflow-y: hidden;
+  padding: 0.5em 0;
+}
+
+.msg-bubble__text .katex {
+  font-size: 1em;
+}
+
+/* Table specific styling */
+.msg-md__table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 0.5em 0;
+}
+
+.msg-md__table th,
+.msg-md__table td {
+  border: 1px solid var(--border);
+  padding: 0.5em 0.8em;
+  text-align: left;
+  vertical-align: top;
+}
+
+.msg-md__table th {
+  background: var(--slate-50);
+  font-weight: 600;
+}
+
+.msg-md__table td br {
+  /* Reduce excessive line breaks in table cells */
+  display: inline;
+  content: " ";
+}
+
+.msg-md__table td br + br {
+  /* Only show actual paragraph breaks */
+  display: block;
+  content: "";
+  margin: 0.3em 0;
+}
+
+/* Ensure LaTeX renders properly in tables */
+.msg-md__table .katex {
+  font-size: 0.95em;
+  white-space: nowrap;
+}
+
+.msg-md__table .katex-display {
+  margin: 0.3em 0;
+}

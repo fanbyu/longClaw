@@ -1,0 +1,216 @@
+{
+  "date": "2026-04-12",
+  "high_risk_knowledge_points": [
+    {
+      "label": "对数函数定义域三要素",
+      "risk": 0.85,
+      "mastery": 0.4,
+      "importance": 0.95,
+      "notes": "易因‘形式熟悉’跳过底≠1检验，属高危静默错误",
+      "last_seen": "2026-04-12",
+      "examples": [
+        "log_{x−1}(x²−4) 忽略 x−1 ≠ 1 → 漏 x ≠ 2"
+      ],
+      "prerequisites": [
+        "不等式解法",
+        "函数概念"
+      ],
+      "similar_points": [
+        "指数函数底数限制",
+        "反三角函数定义域"
+      ],
+      "contains_points": [
+        "底数 > 0 且 ≠ 1",
+        "真数 > 0",
+        "整体表达式有意义"
+      ],
+      "related_points": [
+        "分式定义域",
+        "偶次根式定义域"
+      ]
+    },
+    {
+      "label": "含参二次函数分类讨论框架",
+      "risk": 0.75,
+      "mastery": 0.55,
+      "importance": 0.9,
+      "notes": "a=0常被默认忽略，导致函数类型误判和后续逻辑坍塌",
+      "last_seen": "2026-04-12",
+      "examples": [
+        "f(x)=ax²+2x−1 中未单独讨论 a=0 导致最值误判"
+      ],
+      "prerequisites": [
+        "一次/二次函数图像",
+        "判别式意义"
+      ],
+      "similar_points": [
+        "含参绝对值函数",
+        "含参分段函数"
+      ],
+      "contains_points": [
+        "a=0退化为一次",
+        "a≠0时看Δ与对称轴位置",
+        "闭区间最值需比端点+顶点"
+      ],
+      "related_points": [
+        "含参方程实根分布",
+        "函数单调性含参分析"
+      ]
+    },
+    {
+      "label": "定义域求交集的可视化执行",
+      "risk": 0.8,
+      "mastery": 0.35,
+      "importance": 0.85,
+      "notes": "依赖心算而非纸面操作，错误隐蔽且高频",
+      "last_seen": "2026-04-12",
+      "examples": [
+        "log_{x−1}(x²−4) 同时要求 x>1、x≠2、|x|>2，未画数轴致交集错为 (2,∞)"
+      ],
+      "prerequisites": [
+        "数轴表示不等式",
+        "集合交集概念"
+      ],
+      "similar_points": [
+        "解集端点开闭判断",
+        "参数不等式分类"
+      ],
+      "contains_points": [
+        "多约束分色标注",
+        "数轴标临界点",
+        "取公共部分"
+      ],
+      "related_points": [
+        "解不等式组",
+        "复合函数定义域"
+      ]
+    },
+    {
+      "label": "闭区间最值候选点表格法",
+      "risk": 0.7,
+      "mastery": 0.4,
+      "importance": 0.8,
+      "notes": "习惯性跳过端点验证，表格未形成强制动作记忆",
+      "last_seen": "2026-04-12",
+      "examples": [
+        "f(x)=x³−3x 在 [−2,2] 上漏算 f(−2) 或 f(2)，仅比 f(±1)"
+      ],
+      "prerequisites": [
+        "导数求极值",
+        "函数值计算"
+      ],
+      "similar_points": [
+        "分段函数最值",
+        "含参函数最值"
+      ],
+      "contains_points": [
+        "端点必列",
+        "驻点/不可导点",
+        "代入计算",
+        "显式结论"
+      ],
+      "related_points": [
+        "极值与最值区别",
+        "连续函数最值存在定理"
+      ]
+    }
+  ],
+  "high_frequency_error_types": [
+    {
+      "label": "底数≠1漏判",
+      "severity": 0.95,
+      "repeated": true,
+      "notes": "条件反射缺失，非知识盲区而是执行断点",
+      "last_seen": "2026-04-12",
+      "classic_example": "log_{x−1}(x²−4) 中未排除 x=2",
+      "examples": [
+        "log_{2a−1}(x)",
+        "log_{k²}(x+1)"
+      ],
+      "related_knowledge_points": [
+        "对数函数定义域三要素"
+      ],
+      "similar_errors": [
+        "底≤0未检",
+        "真数≤0漏判"
+      ],
+      "correction_suggestions": [
+        "每见对数即默念‘底>0且≠1’",
+        "在草稿纸左上角写‘底≠1’作视觉锚点"
+      ]
+    },
+    {
+      "label": "三色笔法未落地",
+      "severity": 0.85,
+      "repeated": true,
+      "notes": "认知到方法但未转化为肌肉记忆，属执行层断点",
+      "last_seen": "2026-04-12",
+      "classic_example": "混合定义域题中，心里想‘红：x>1；蓝：x≠2’但未真用红蓝笔标在题干旁",
+      "examples": [
+        "√(x−1) + log_{x}(x²−1) 的定义域"
+      ],
+      "related_knowledge_points": [
+        "定义域求交集的可视化执行"
+      ],
+      "similar_errors": [
+        "数轴未画",
+        "交集并集混淆"
+      ],
+      "correction_suggestions": [
+        "无实物不开始解题（必须备三色笔）",
+        "拍照自查：题干是否有三种颜色痕迹？"
+      ]
+    },
+    {
+      "label": "a=0突变跳过",
+      "severity": 0.9,
+      "repeated": true,
+      "notes": "思维惯性导致关键分支被系统性忽略",
+      "last_seen": "2026-04-12",
+      "classic_example": "f(x)=ax²+2x−1 直接按二次函数求顶点，未先问‘a可能为0吗？’",
+      "examples": [
+        "f(x)=(m−1)x²+2mx+1"
+      ],
+      "related_knowledge_points": [
+        "含参二次函数分类讨论框架"
+      ],
+      "similar_errors": [
+        "分式中分母含参未验零",
+        "指数函数底数含参未验正且≠1"
+      ],
+      "correction_suggestions": [
+        "解前必写‘参数突变清单’：a=0? Δ=0? 对称轴∈区间？",
+        "a=0时重命名函数：f(x)=2x−1（一次）"
+      ]
+    },
+    {
+      "label": "端点未代入比较",
+      "severity": 0.75,
+      "repeated": true,
+      "notes": "追求速度牺牲完整性，表格法未内化为解题起点",
+      "last_seen": "2026-04-12",
+      "classic_example": "求 f(x)=x²−4x 在 [0,5] 最值，只算顶点 f(2)=−4，漏 f(0)=0 和 f(5)=5",
+      "examples": [
+        "f(x)=sinx 在 [π/4, 3π/2]"
+      ],
+      "related_knowledge_points": [
+        "闭区间最值候选点表格法"
+      ],
+      "similar_errors": [
+        "驻点漏算",
+        "不可导点忽略"
+      ],
+      "correction_suggestions": [
+        "强制四行表格：x｜f(x)｜备注｜结论",
+        "表格第一行固定写‘端点’"
+      ]
+    }
+  ],
+  "learning_status_summary": "函数模块处于‘知其然但易失严谨性’阶段：概念理解达标，但定义域三要素、含参分类、最值流程等关键环节存在高频执行断点，需通过强制纸面动作固化规范。",
+  "tomorrow_study_suggestions": [
+    "三色笔法实战（5题，含≥2道对数含参）",
+    "a=0专项（3题，每道先填参数突变清单）",
+    "候选点表格限时训练（3题，12分钟内完成四行表格）",
+    "默写‘底真双限’口诀及3个反例并注明错误原因"
+  ]
+}

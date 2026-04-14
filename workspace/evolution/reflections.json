@@ -1,0 +1,31 @@
+[
+  {
+    "session_id": "test_session_001",
+    "quality_metrics": {
+      "overall_quality_score": 0.75,
+      "completeness_score": 0.8,
+      "accuracy_score": 0.7,
+      "clarity_score": 0.75,
+      "engagement_score": 0.7
+    },
+    "improvement_areas": [
+      {
+        "area": "解答完整性",
+        "current_score": 0.8,
+        "target_score": 0.9,
+        "suggestion": "增加更多解题步骤",
+        "priority": "medium"
+      }
+    ],
+    "evolution_hypotheses": [
+      {
+        "type": "prompt_enhancement",
+        "description": "在提示词中强调详细步骤",
+        "expected_impact": "提高完整性评分 10%",
+        "confidence": 0.7
+      }
+    ],
+    "timestamp": "2026-04-10T15:10:17.106333",
+    "id": "reflection_1"
+  }
+]

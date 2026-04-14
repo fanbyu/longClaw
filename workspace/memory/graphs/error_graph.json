@@ -1,0 +1,1298 @@
+{
+  "graph": "error",
+  "updated_at": "2026-04-14T06:03:33.232884",
+  "nodes": [
+    {
+      "id": "err:函数定义域-529f5ee4fd",
+      "type": "error_pattern",
+      "label": "函数定义域",
+      "error_count": 27,
+      "time_points": [
+        "2026-04-02",
+        "2026-04-10",
+        "2026-04-11",
+        "2026-04-12"
+      ],
+      "examples": [
+        {
+          "text": "log_{2a−1}(x)",
+          "timestamp": "2026-04-12"
+        },
+        {
+          "text": "log_{k²}(x+1)",
+          "timestamp": "2026-04-12"
+        },
+        {
+          "text": "f(x) = ln(x²−4)",
+          "timestamp": "2026-04-10"
+        },
+        {
+          "text": "f(x) = 1/√(5−x)",
+          "timestamp": "2026-04-10"
+        },
+        {
+          "text": "f(x) = ln(x²−1)/√(3−x)",
+          "timestamp": "2026-04-10"
+        },
+        {
+          "text": "y = 1/√(x+2) + √(5−x)",
+          "timestamp": "2026-04-10"
+        },
+        {
+          "text": "解方程得 x=2，但未说明 x≠0 是否成立",
+          "timestamp": "2026-04-10"
+        },
+        {
+          "text": "f(x)=√(x+3)/(x²−4)",
+          "timestamp": "2026-04-10"
+        }
+      ],
+      "status": "active",
+      "severity": 0.95,
+      "repeated": true,
+      "first_seen": "2026-04-02",
+      "last_seen": "2026-04-12",
+      "notes": "相似概念区分不清；原标签过于宽泛，细化为函数相关概念混淆；标签已较通用，保留但补充典型例子；标签过于宽泛，建议细化为具体概念混淆类型；相似函数概念区分不清，需强化概念辨析训练；Most frequent and consequential confusion is domain vs. range; anchor refinement there.；常见于复合函数，本质是逻辑‘且’关系；无法根据解析式判断图像特征或反之；标签简化，保持核心含义；候选节点，可简化为'函数图像与解析式对应错误'；简化标签保持核心含义；解题前未先确定函数定义域导致后续错误；解题第一步未写定义域，导致后续错误；解题第一步未写定义域，导致后续讨论范围错误；求函数性质前未先确定定义域，导致后续分析全部错误；求函数性质时忘记先确定定义域；解题第一步未写定义域导致后续错误；解题第一步未写定义域，导致后续讨论范围错误；解题前未先确定函数定义域；解题第一步未写定义域，导致后续讨论范围错误；Too specific; merge into active knowledge node with same conceptual core and broader applicability.；高考大题按步骤给分，跳跃导致失分；解题过程省略关键变形步骤，高考按步给分易失分；高考大题按步骤给分，跳跃会导致失分；解题过程省略关键步骤，高考按步骤给分易失分；关键代数变形未写清楚；与解题步骤跳跃本质相同，合并更简洁；高考大题按步骤给分，关键变形未写清楚导致失分；高考大题按步骤给分，关键步骤未写清楚；解题过程省略关键步骤；原标签不够明确，改为描述解题过程缺陷；标签过于宽泛，建议细化为具体步骤缺失类型；原标签偏描述性，'省略'更准确指向缺失动作；聚焦高考按步给分场景；Not aligned — 'steps' belong to process rigor; better refined as 'process incompleteness' but active node '定义域优先原则' is misaligned. Instead: refine into '解题规范' — but no active node exists. So prefer merging into broader '导数应用（单调性/极值/最值）' as procedural flaw within that context. However, per instruction: only refine if under-described or overly specific. '步骤跳跃' has classic_example and clear meaning — no refinement needed beyond merge. So remove this entry.；答案对但推理链断裂，掩盖深层理解缺口；Direct manifestation of ignoring domain-first logic.；根源是‘过程意识’薄弱，把定义域当成可选步骤；Overly procedural label; merges into broader conceptual node with same root cause: failure to apply domain constraints before analysis.；Under-described candidate node; refined to clarify core confusion (domain vs. range) while preserving reusable label.；Too narrow; subsumed under active '函数定义域' which already covers multi-condition omission.；Specific instance of multi-condition logic failure; refine into core '函数定义域' node.；Overly specific; merge into broader '对数定义域' with reusable pattern for base ≠ 1 constraint.；Overly specific; merge into broader '对数定义域' with reusable pattern for N > 0 constraint.；Redundant with '对数底数忽略≠1约束'; refine to unified '对数定义域' covering both base > 0 and base ≠ 1.；本质是逻辑优先级意识薄弱，未建立‘先域后形’习惯；条件反射缺失，非知识盲区而是执行断点；对数逆运算本质理解不深，记忆碎片化；Overly broad label; refine to emphasize multi-condition logic and 'and' structure, not just listing.",
+      "related_knowledge_points": [
+        "函数定义域的结构化求解",
+        "一次函数图像",
+        "函数定义域与值域",
+        "函数定义域",
+        "函数三要素",
+        "定义域优先原则",
+        "函数概念基础",
+        "导数与函数综合",
+        "解题规范",
+        "导数应用"
+      ],
+      "classic_example": "求 f(x) = 1/√(x−2) 的定义域时，只写 x > 2，漏写根号内 ≥ 0 的隐含要求（实际只需 x > 2，但逻辑链不完整）",
+      "correction_suggestions": [
+        "每条限制单独写出",
+        "用数轴标出各条件范围",
+        "取公共部分（交集）",
+        "先找斜率正负，再找截距",
+        "多画几个点验证图像",
+        "解题第一步：用集合/区间写出定义域",
+        "画数轴标出禁点与允许区间",
+        "解题第一步写定义域"
+      ],
+      "display_size": 136.0,
+      "similar_errors": []
+    },
+    {
+      "id": "err:分类讨论完整性-8bee513311",
+      "type": "error_pattern",
+      "label": "分类讨论完整性",
+      "error_count": 14,
+      "time_points": [
+        "2026-04-10",
+        "2026-04-02",
+        "2026-04-12",
+        "2026-04-13"
+      ],
+      "examples": [
+        {
+          "text": "(−∞,−2)∪(2,∞) 对应双侧涂色",
+          "timestamp": "2026-04-13"
+        },
+        {
+          "text": "f(x)=ax²+bx+c → 若a=0，则f(x)=bx+c",
+          "timestamp": "2026-04-13"
+        },
+        {
+          "text": "f(x)=(m−1)x²+2mx+1",
+          "timestamp": "2026-04-12"
+        },
+        {
+          "text": "√(x−1) + log_{x}(x²−1) 的定义域",
+          "timestamp": "2026-04-12"
+        },
+        {
+          "text": "含参二次函数开口方向",
+          "timestamp": "2026-04-10"
+        },
+        {
+          "text": "含参绝对值零点位置",
+          "timestamp": "2026-04-10"
+        },
+        {
+          "text": "含参指数函数单调性",
+          "timestamp": "2026-04-10"
+        },
+        {
+          "text": "含参绝对值不等式",
+          "timestamp": "2026-04-10"
+        }
+      ],
+      "status": "active",
+      "severity": 0.9,
+      "repeated": true,
+      "first_seen": "2026-04-02",
+      "last_seen": "2026-04-13",
+      "notes": "含参问题临界点找不全或分段标准混乱；求导后未完整找出所有零点导致讨论不完整；含参函数临界点遗漏或边界值未检验；含参问题漏掉临界点或边界情况；含参问题易漏掉参数分界点或导数零点；含参问题临界点找不全，数轴分段不完整；含参问题临界点找不全，数轴分段不完整；含参问题中容易漏掉临界点或参数分界情况；含参问题临界点找不全，曾漏掉x=-1；含参问题临界点找不全，区间分段不完整；Refine to match active knowledge label; 'completeness' is the core reusable pattern, not just 'missing critical case'.；求导零点时漏解或忽略参数分界；求导零点时易漏解或忽略参数分界点，需补充典型例子；Not a standalone error type — it's a manifestation of incomplete classification logic.；本质是数学严谨性训练不足；源于对‘参数改变函数类别’敏感度不足；思维惯性导致关键分支被系统性忽略；认知到方法但未转化为肌肉记忆，属执行层断点；Refine to unify under core pattern: missing structural breakpoints (a=0, Δ=0, domain edges).",
+      "related_knowledge_points": [
+        "分类讨论逻辑",
+        "分类讨论思想",
+        "含参函数分类讨论",
+        "临界点分析",
+        "导数与函数综合",
+        "导数应用",
+        "分类讨论完整性",
+        "含参分类讨论逻辑",
+        "含参分类讨论",
+        "含参分类讨论完整性"
+      ],
+      "classic_example": "解 {x | x > 2} ∩ {x | x < 5} 时直接写 (2,5)，未画数轴涂色",
+      "correction_suggestions": [
+        "列出所有使表达式结构改变的参数值",
+        "按临界值将参数空间分段",
+        "列出所有使函数类型/性质突变的参数值",
+        "逐类验证",
+        "列出所有临界点再分段",
+        "用数轴辅助分析参数范围",
+        "解方程后验算所有根",
+        "画数轴标记临界点"
+      ],
+      "display_size": 136.0,
+      "similar_errors": []
+    },
+    {
+      "id": "err:导数应用-单调性-极值-最值-6050c86fb4",
+      "type": "error_pattern",
+      "label": "导数应用（单调性/极值/最值）",
+      "error_count": 14,
+      "time_points": [
+        "2026-04-10",
+        "2026-04-02",
+        "2026-04-11",
+        "2026-04-12",
+        "2026-04-13"
+      ],
+      "examples": [
+        {
+          "text": "∴ 最大值 = 7，最小值 = −3",
+          "timestamp": "2026-04-13"
+        },
+        {
+          "text": "f(x)=sinx 在 [π/4, 3π/2]",
+          "timestamp": "2026-04-12"
+        },
+        {
+          "text": "f(x)=sinx在[π/4,3π/2]上的最小值",
+          "timestamp": "2026-04-10"
+        },
+        {
+          "text": "f(x)=eˣ−x在[−1,1]上的最值",
+          "timestamp": "2026-04-10"
+        },
+        {
+          "text": "三角函数在闭区间最值",
+          "timestamp": "2026-04-10"
+        },
+        {
+          "text": "三次函数在给定区间最值",
+          "timestamp": "2026-04-10"
+        },
+        {
+          "text": "f(x)=eˣ−x在[0,1]",
+          "timestamp": "2026-04-10"
+        },
+        {
+          "text": "f(x)=|x²−1|在[−1,2]",
+          "timestamp": "2026-04-10"
+        }
+      ],
+      "status": "active",
+      "severity": 0.85,
+      "repeated": true,
+      "first_seen": "2026-04-02",
+      "last_seen": "2026-04-13",
+      "notes": "闭区间最值问题忘记比较端点值；只分析极值点忘记验证区间端点；闭区间最值问题未检验端点；闭区间最值问题常忘记计算端点；闭区间最值问题未比较端点值与极值点；闭区间最值问题忘记检验端点；闭区间最值问题未检验端点；闭区间最值问题未检验端点；Overly operational label; merge into concise, standard knowledge-aligned error pattern.；即使函数在内部取得极值，端点仍可能为最值；思维惯性导致流程缺环；Not a standalone error pattern — it's the canonical operational flaw *within* the broader derivative application workflow.；过度依赖导数思维，忽视闭区间拓扑特性；追求速度牺牲完整性，表格法未内化为解题起点；Refine to highlight the canonical procedural flaw: omission of endpoints in closed-interval extremum analysis.",
+      "related_knowledge_points": [
+        "闭区间最值判定",
+        "闭区间上函数最值",
+        "极值最值问题",
+        "闭区间连续函数性质",
+        "导数与函数综合",
+        "导数应用",
+        "含参函数分类讨论",
+        "闭区间上函数最值的规范流程",
+        "闭区间最值求解",
+        "闭区间最值规范流程"
+      ],
+      "classic_example": "求 f(x) = x² 在 [−1, 2] 上最大值，只算 f'(x)=0 得 x=0，得 f(0)=0，却漏算 f(−1)=1 和 f(2)=4",
+      "correction_suggestions": [
+        "强制列表：所有驻点+不可导点+左右端点",
+        "统一计算并比大小",
+        "强制列出所有候选点：导数为0点、导数不存在点、左右端点",
+        "牢记闭区间最值三步：极值点+两端点",
+        "用表格列出所有候选值",
+        "闭区间必验端点",
+        "开区间考虑极限趋势",
+        "闭区间最值三步检查：求导零点、算端点、比较大小"
+      ],
+      "display_size": 136.0,
+      "similar_errors": []
+    },
+    {
+      "id": "err:构造函数法-ddd79b1b30",
+      "type": "error_pattern",
+      "label": "构造函数法",
+      "error_count": 4,
+      "time_points": [
+        "2026-04-02"
+      ],
+      "examples": [
+        {
+          "text": "移项方向错误",
+          "timestamp": "2026-04-02"
+        },
+        {
+          "text": "构造后无法求导简化",
+          "timestamp": "2026-04-02"
+        },
+        {
+          "text": "未利用已知不等式",
+          "timestamp": "2026-04-02"
+        },
+        {
+          "text": "移项不完整",
+          "timestamp": "2026-04-02"
+        },
+        {
+          "text": "常数项遗漏",
+          "timestamp": "2026-04-02"
+        },
+        {
+          "text": "目标不等价",
+          "timestamp": "2026-04-02"
+        },
+        {
+          "text": "目标函数变形错误",
+          "timestamp": "2026-04-02"
+        },
+        {
+          "text": "等价变形错误",
+          "timestamp": "2026-04-02"
+        }
+      ],
+      "status": "active",
+      "severity": 0.7,
+      "repeated": true,
+      "first_seen": "2026-04-02",
+      "last_seen": "2026-04-02",
+      "notes": "导数压轴题中辅助函数构造思路不清晰；构造辅助函数时移项错误或常数项遗漏；移项构造时符号搞反导致证明失败；不等式证明时辅助函数构造不合理，导致无法利用单调性；候选节点，标签明确可保留；方向错误只是构造函数问题的一种，简化为通用标签；不等式证明时构造的函数与原不等式不等价；构造辅助函数时常数项处理错误；不等式证明时构造的辅助函数与原问题不等价；不等式证明时构造的函数与原目标不等价；不等式证明时构造的函数与原目标不等价；核心问题是构造后与原不等式不等价，非泛泛‘错误’；便于后续匹配等价变形训练；Label is already aligned; refinement unnecessary — but original '构造函数不等价' was merged in, so this candidate becomes redundant. Keep refinement to unify under active '构造函数法'.；Label is aligned, but classic_example clarifies the critical 'equivalence break' — retain as-is with clarified exemplar.；Clarify core failure: loss of equivalence due to incomplete移项 (missing constant term).",
+      "related_knowledge_points": [
+        "不等式证明-构造函数法",
+        "导数应用",
+        "导数与函数综合",
+        "不等式证明"
+      ],
+      "classic_example": "证明e^x≥x+1时构造h(x)=e^x-x而非h(x)=e^x-x-1",
+      "correction_suggestions": [
+        "总结常见构造模型",
+        "多练移项构造函数题型",
+        "移项后检查等价性",
+        "常数项不能遗漏",
+        "验证h(x)≥0与原命题等价",
+        "统一移项到一侧",
+        "构造后验证目标等价",
+        "将不等式移项为一侧≥0形式"
+      ],
+      "display_size": 123.58,
+      "similar_errors": []
+    },
+    {
+      "id": "err:对数函数本质理解-e2d7013f63",
+      "type": "error_pattern",
+      "label": "对数函数本质理解",
+      "error_count": 2,
+      "time_points": [
+        "2026-04-10"
+      ],
+      "examples": [
+        {
+          "text": "log_{0.5}x",
+          "timestamp": "2026-04-10"
+        },
+        {
+          "text": "log_{a}x (a参数未讨论)",
+          "timestamp": "2026-04-10"
+        }
+      ],
+      "status": "active",
+      "severity": 0.87,
+      "repeated": true,
+      "first_seen": "2026-04-10",
+      "last_seen": "2026-04-10",
+      "notes": "Matches active '对数函数本质理解' which explicitly notes '误以为log_a(x)恒增'.；Synonym of '对数底数单调性误判'; merge into '对数函数本质理解'.；Core misconception is monotonicity dependence on base — keep label, clarify with classic example.",
+      "related_knowledge_points": [
+        "对数函数本质理解",
+        "对数函数图像",
+        "函数单调性判定"
+      ],
+      "classic_example": "认为 log_{0.5}x 是增函数",
+      "correction_suggestions": [
+        "底数a>1→↑；0<a<1→↓；必须显式写出分类依据",
+        "画图辅助：过(1,0)，底小则左高右低",
+        "换底后观察符号变化",
+        "a > 1 → 增；0 < a < 1 → 减",
+        "记口诀：底大增，底小减"
+      ],
+      "display_size": 110.1,
+      "similar_errors": []
+    },
+    {
+      "id": "err:代数基础运算-9e5c7bf289",
+      "type": "error_pattern",
+      "label": "代数基础运算",
+      "error_count": 3,
+      "time_points": [
+        "2026-04-02"
+      ],
+      "examples": [
+        {
+          "text": "x-3=5 → x=5-3",
+          "timestamp": "2026-04-02"
+        },
+        {
+          "text": "2x+1=3x-2 → 2x-3x=-2-1",
+          "timestamp": "2026-04-02"
+        },
+        {
+          "text": "-(a+b)=-a+b",
+          "timestamp": "2026-04-02"
+        },
+        {
+          "text": "2(x-3)=2x-3",
+          "timestamp": "2026-04-02"
+        }
+      ],
+      "status": "active",
+      "severity": 0.7,
+      "repeated": true,
+      "first_seen": "2026-04-02",
+      "last_seen": "2026-04-02",
+      "notes": "方程移项时忘记改变符号；限定在‘方程’场景，避免与不等式移项混淆；‘符号错误’比‘不变号’更覆盖反向错；Too narrow; belongs under foundational algebraic fluency.；括号前是负号时，括号内各项未变号；正负号、括号展开易出错；‘括号展开’比‘去括号’更符合课标术语，且明确操作类型",
+      "related_knowledge_points": [
+        "一元一次方程解法",
+        "等式性质",
+        "整式加减运算",
+        "乘法分配律"
+      ],
+      "classic_example": "3-(2x-5)=3-2x-5（应为3-2x+5）",
+      "correction_suggestions": [
+        "移项必变号，默念口诀",
+        "每步写清楚符号变化",
+        "括号前负号，逐项变号",
+        "先用分配律展开再合并"
+      ],
+      "display_size": 112.54,
+      "similar_errors": []
+    },
+    {
+      "id": "err:反例归因绑定定义-40566b492a",
+      "type": "error_pattern",
+      "label": "反例归因绑定定义",
+      "error_count": 1,
+      "time_points": [
+        "2026-04-13"
+      ],
+      "examples": [
+        {
+          "text": "log₁(5) 违反‘底数 ≠ 1’",
+          "timestamp": "2026-04-13"
+        }
+      ],
+      "status": "active",
+      "severity": 0.75,
+      "repeated": true,
+      "first_seen": "2026-04-13",
+      "last_seen": "2026-04-13",
+      "notes": "Label already precise; refine only to reinforce binding to textbook definition language.",
+      "related_knowledge_points": [
+        "反例归因绑定定义",
+        "概念精确性"
+      ],
+      "classic_example": "说‘log₋₂(4) 不合法’，但未指出违反‘底数 > 0’这一定义条件",
+      "correction_suggestions": [
+        "每个反例旁写1句话",
+        "必须含‘违反[原文条件]’结构",
+        "括号内引用教材/笔记原话"
+      ],
+      "display_size": 92.99
+    },
+    {
+      "id": "err:恒成立问题-96616dcc39",
+      "type": "error_pattern",
+      "label": "恒成立问题",
+      "error_count": 2,
+      "time_points": [
+        "2026-04-02"
+      ],
+      "examples": [
+        {
+          "text": "分离参数后忘记讨论分母符号",
+          "timestamp": "2026-04-02"
+        },
+        {
+          "text": "最值法未考虑定义域限制",
+          "timestamp": "2026-04-02"
+        },
+        {
+          "text": "参数移到错误一侧",
+          "timestamp": "2026-04-02"
+        }
+      ],
+      "status": "active",
+      "severity": 0.7,
+      "repeated": true,
+      "first_seen": "2026-04-02",
+      "last_seen": "2026-04-02",
+      "notes": "分离参数与最值法选择不当，或分离后最值求解错误；分离参数时不等号方向或最值类型搞错；强调‘策略选择’而非泛泛‘误用’，区分计算错误与方法误选；Strategy choice is part of the broader concept; no need for separate error node.",
+      "related_knowledge_points": [
+        "恒成立问题",
+        "分离参数法"
+      ],
+      "classic_example": "f(x)≥0恒成立时错误分离参数导致分类复杂化",
+      "correction_suggestions": [
+        "优先尝试分离参数，若复杂则用最值法",
+        "分离后检查新函数定义域",
+        "明确≥对应最小值，≤对应最大值",
+        "分离后检查不等号方向"
+      ],
+      "display_size": 101.5,
+      "similar_errors": []
+    },
+    {
+      "id": "err:导数求导公式-8e9d4ce67e",
+      "type": "error_pattern",
+      "label": "导数求导公式",
+      "error_count": 2,
+      "time_points": [
+        "2026-04-02"
+      ],
+      "examples": [
+        {
+          "text": "链式法则内层导数符号错",
+          "timestamp": "2026-04-02"
+        },
+        {
+          "text": "乘积求导展开错误",
+          "timestamp": "2026-04-02"
+        },
+        {
+          "text": "商法则分子符号错",
+          "timestamp": "2026-04-02"
+        },
+        {
+          "text": "斜率与导数值混淆",
+          "timestamp": "2026-04-02"
+        },
+        {
+          "text": "点斜式公式记错",
+          "timestamp": "2026-04-02"
+        },
+        {
+          "text": "法线斜率计算错误",
+          "timestamp": "2026-04-02"
+        }
+      ],
+      "status": "active",
+      "severity": 0.7,
+      "repeated": true,
+      "first_seen": "2026-04-02",
+      "last_seen": "2026-04-02",
+      "notes": "求导过程中符号处理不当，尤其是复合函数；‘求导’比‘导数计算’更简洁通用；保留‘符号错误’直指要害；Symptom of formula application weakness, not a distinct error category.；切线方程点斜式与导数几何意义混淆；候选节点，标签明确可保留；公式记错只是切线问题的一种，简化为通用标签",
+      "related_knowledge_points": [
+        "导数求导公式",
+        "复合函数求导",
+        "导数几何意义",
+        "直线方程"
+      ],
+      "classic_example": "求y=x²在(1,1)处切线写成y-1=2x而非y-1=2(x-1)",
+      "correction_suggestions": [
+        "分步求导并标注每步",
+        "求导后代入特殊值验证",
+        "牢记点斜式：y-y₀=f'(x₀)(x-x₀)",
+        "求完切线代入切点验证"
+      ],
+      "display_size": 101.5,
+      "similar_errors": []
+    },
+    {
+      "id": "err:零点个数判断-450454de5c",
+      "type": "error_pattern",
+      "label": "零点个数判断",
+      "error_count": 1,
+      "time_points": [
+        "2026-04-02"
+      ],
+      "examples": [
+        {
+          "text": "函数图像趋势判断错误",
+          "timestamp": "2026-04-02"
+        },
+        {
+          "text": "交点个数目测不准确",
+          "timestamp": "2026-04-02"
+        },
+        {
+          "text": "极值点位置与图像不符",
+          "timestamp": "2026-04-02"
+        }
+      ],
+      "status": "active",
+      "severity": 0.65,
+      "repeated": true,
+      "first_seen": "2026-04-02",
+      "last_seen": "2026-04-02",
+      "notes": "零点问题、不等式问题未充分利用图像辅助分析；候选节点需补充典型例子，标签可保留；‘缺失’比‘不充分’更明确问题性质；‘图像辅助’比‘数形结合’更具体可干预；Supportive strategy, not core error; subsumed under the knowledge point it serves.",
+      "related_knowledge_points": [
+        "零点个数判断",
+        "函数图像绘制"
+      ],
+      "classic_example": "判断零点个数时未画草图导致漏解",
+      "correction_suggestions": [
+        "复杂函数先画草图再分析",
+        "标注关键点：零点、极值点、端点"
+      ],
+      "display_size": 87.93
+    }
+  ],
+  "edges": [
+    {
+      "source": "err:代数基础运算-9e5c7bf289",
+      "target": "kp:一元一次方程解法-d5a0b8e4ab",
+      "relation": "corresponds_to",
+      "occurrences": 1,
+      "strength": 0.48,
+      "updated_at": "2026-04-02",
+      "status": "active"
+    },
+    {
+      "source": "err:代数基础运算-9e5c7bf289",
+      "target": "kp:等式性质-1d1bea063d",
+      "relation": "corresponds_to",
+      "occurrences": 1,
+      "strength": 0.48,
+      "updated_at": "2026-04-02",
+      "status": "active"
+    },
+    {
+      "source": "err:代数基础运算-9e5c7bf289",
+      "target": "kp:整式加减运算-e5db30cbf3",
+      "relation": "corresponds_to",
+      "occurrences": 1,
+      "strength": 0.48,
+      "updated_at": "2026-04-02",
+      "status": "active"
+    },
+    {
+      "source": "err:代数基础运算-9e5c7bf289",
+      "target": "kp:乘法分配律-338ef8eb27",
+      "relation": "corresponds_to",
+      "occurrences": 1,
+      "strength": 0.48,
+      "updated_at": "2026-04-02",
+      "status": "active"
+    },
+    {
+      "source": "err:函数定义域-529f5ee4fd",
+      "target": "kp:一次函数图像-271b0425f4",
+      "relation": "corresponds_to",
+      "occurrences": 1,
+      "strength": 0.48,
+      "updated_at": "2026-04-02",
+      "status": "active"
+    },
+    {
+      "source": "err:函数定义域-529f5ee4fd",
+      "target": "kp:函数定义域与值域-3a2992daa7",
+      "relation": "corresponds_to",
+      "occurrences": 1,
+      "strength": 0.48,
+      "updated_at": "2026-04-02",
+      "status": "active"
+    },
+    {
+      "source": "err:函数定义域-529f5ee4fd",
+      "target": "kp:函数三要素-8a987b1bc1",
+      "relation": "corresponds_to",
+      "occurrences": 1,
+      "strength": 0.48,
+      "updated_at": "2026-04-02",
+      "status": "active"
+    },
+    {
+      "source": "err:函数定义域-529f5ee4fd",
+      "target": "kp:定义域优先原则-a085754062",
+      "relation": "corresponds_to",
+      "occurrences": 1,
+      "strength": 0.48,
+      "updated_at": "2026-04-10",
+      "status": "active"
+    },
+    {
+      "source": "err:分类讨论完整性-8bee513311",
+      "target": "kp:含参函数分类讨论-783240a8c0",
+      "relation": "corresponds_to",
+      "occurrences": 1,
+      "strength": 0.48,
+      "updated_at": "2026-04-02",
+      "status": "active"
+    },
+    {
+      "source": "err:分类讨论完整性-8bee513311",
+      "target": "kp:临界点分析-2c7abe1cfa",
+      "relation": "corresponds_to",
+      "occurrences": 1,
+      "strength": 0.48,
+      "updated_at": "2026-04-02",
+      "status": "active"
+    },
+    {
+      "source": "err:导数求导公式-8e9d4ce67e",
+      "target": "kp:导数求导公式-8e9d4ce67e",
+      "relation": "corresponds_to",
+      "occurrences": 1,
+      "strength": 0.48,
+      "updated_at": "2026-04-02",
+      "status": "active"
+    },
+    {
+      "source": "err:导数求导公式-8e9d4ce67e",
+      "target": "kp:复合函数求导-ea5ebbbfbc",
+      "relation": "corresponds_to",
+      "occurrences": 1,
+      "strength": 0.48,
+      "updated_at": "2026-04-02",
+      "status": "active"
+    },
+    {
+      "source": "err:导数应用-单调性-极值-最值-6050c86fb4",
+      "target": "kp:极值最值问题-006abce996",
+      "relation": "corresponds_to",
+      "occurrences": 1,
+      "strength": 0.48,
+      "updated_at": "2026-04-02",
+      "status": "active"
+    },
+    {
+      "source": "err:导数应用-单调性-极值-最值-6050c86fb4",
+      "target": "kp:闭区间连续函数性质-11a3fd3665",
+      "relation": "corresponds_to",
+      "occurrences": 1,
+      "strength": 0.48,
+      "updated_at": "2026-04-02",
+      "status": "active"
+    },
+    {
+      "source": "err:恒成立问题-96616dcc39",
+      "target": "kp:恒成立问题-96616dcc39",
+      "relation": "corresponds_to",
+      "occurrences": 1,
+      "strength": 0.48,
+      "updated_at": "2026-04-02",
+      "status": "active"
+    },
+    {
+      "source": "err:恒成立问题-96616dcc39",
+      "target": "kp:分离参数法-7f8c058cf6",
+      "relation": "corresponds_to",
+      "occurrences": 1,
+      "strength": 0.48,
+      "updated_at": "2026-04-02",
+      "status": "active"
+    },
+    {
+      "source": "err:零点个数判断-450454de5c",
+      "target": "kp:零点个数判断-450454de5c",
+      "relation": "corresponds_to",
+      "occurrences": 1,
+      "strength": 0.48,
+      "updated_at": "2026-04-02",
+      "status": "active"
+    },
+    {
+      "source": "err:零点个数判断-450454de5c",
+      "target": "kp:函数图像绘制-4d12eb7ae5",
+      "relation": "corresponds_to",
+      "occurrences": 1,
+      "strength": 0.48,
+      "updated_at": "2026-04-02",
+      "status": "active"
+    },
+    {
+      "source": "err:构造函数法-ddd79b1b30",
+      "target": "kp:不等式证明-构造函数法-8536edce92",
+      "relation": "corresponds_to",
+      "occurrences": 1,
+      "strength": 0.48,
+      "updated_at": "2026-04-02",
+      "status": "active"
+    },
+    {
+      "source": "err:构造函数法-ddd79b1b30",
+      "target": "kp:导数应用-37178b9b46",
+      "relation": "corresponds_to",
+      "occurrences": 1,
+      "strength": 0.48,
+      "updated_at": "2026-04-02",
+      "status": "active"
+    },
+    {
+      "source": "err:导数求导公式-8e9d4ce67e",
+      "target": "kp:导数几何意义-c2829b3a17",
+      "relation": "corresponds_to",
+      "occurrences": 1,
+      "strength": 0.48,
+      "updated_at": "2026-04-02",
+      "status": "active"
+    },
+    {
+      "source": "err:导数求导公式-8e9d4ce67e",
+      "target": "kp:直线方程-3a639b6e65",
+      "relation": "corresponds_to",
+      "occurrences": 1,
+      "strength": 0.48,
+      "updated_at": "2026-04-02",
+      "status": "active"
+    },
+    {
+      "source": "err:分类讨论完整性-8bee513311",
+      "target": "kp:导数与函数综合-b2f1524e01",
+      "relation": "corresponds_to",
+      "occurrences": 1,
+      "strength": 0.48,
+      "updated_at": "2026-04-02",
+      "status": "active"
+    },
+    {
+      "source": "err:导数应用-单调性-极值-最值-6050c86fb4",
+      "target": "kp:导数与函数综合-b2f1524e01",
+      "relation": "corresponds_to",
+      "occurrences": 1,
+      "strength": 0.48,
+      "updated_at": "2026-04-02",
+      "status": "active"
+    },
+    {
+      "source": "err:构造函数法-ddd79b1b30",
+      "target": "kp:导数与函数综合-b2f1524e01",
+      "relation": "corresponds_to",
+      "occurrences": 1,
+      "strength": 0.48,
+      "updated_at": "2026-04-02",
+      "status": "active"
+    },
+    {
+      "source": "err:构造函数法-ddd79b1b30",
+      "target": "kp:不等式证明-f5ecd8f29b",
+      "relation": "corresponds_to",
+      "occurrences": 1,
+      "strength": 0.48,
+      "updated_at": "2026-04-02",
+      "status": "active"
+    },
+    {
+      "source": "err:函数定义域-529f5ee4fd",
+      "target": "kp:导数与函数综合-b2f1524e01",
+      "relation": "corresponds_to",
+      "occurrences": 1,
+      "strength": 0.48,
+      "updated_at": "2026-04-02",
+      "status": "active"
+    },
+    {
+      "source": "err:函数定义域-529f5ee4fd",
+      "target": "kp:规范解题-22bd3f64c6",
+      "relation": "corresponds_to",
+      "occurrences": 1,
+      "strength": 0.48,
+      "updated_at": "2026-04-02",
+      "status": "active"
+    },
+    {
+      "source": "err:函数定义域-529f5ee4fd",
+      "target": "kp:函数概念基础-910cfbe05b",
+      "relation": "corresponds_to",
+      "occurrences": 1,
+      "strength": 0.48,
+      "updated_at": "2026-04-02",
+      "status": "active"
+    },
+    {
+      "source": "err:分类讨论完整性-8bee513311",
+      "target": "kp:导数应用-37178b9b46",
+      "relation": "corresponds_to",
+      "occurrences": 1,
+      "strength": 0.48,
+      "updated_at": "2026-04-02",
+      "status": "active"
+    },
+    {
+      "source": "err:分类讨论完整性-8bee513311",
+      "target": "err:导数应用-单调性-极值-最值-6050c86fb4",
+      "relation": "similar_error",
+      "occurrences": 1,
+      "strength": 0.48,
+      "updated_at": "2026-04-02",
+      "status": "active"
+    },
+    {
+      "source": "err:导数应用-单调性-极值-最值-6050c86fb4",
+      "target": "kp:导数应用-37178b9b46",
+      "relation": "corresponds_to",
+      "occurrences": 1,
+      "strength": 0.48,
+      "updated_at": "2026-04-02",
+      "status": "active"
+    },
+    {
+      "source": "err:导数应用-单调性-极值-最值-6050c86fb4",
+      "target": "kp:含参函数分类讨论-783240a8c0",
+      "relation": "corresponds_to",
+      "occurrences": 1,
+      "strength": 0.48,
+      "updated_at": "2026-04-02",
+      "status": "active"
+    },
+    {
+      "source": "err:导数应用-单调性-极值-最值-6050c86fb4",
+      "target": "err:分类讨论完整性-8bee513311",
+      "relation": "similar_error",
+      "occurrences": 1,
+      "strength": 0.48,
+      "updated_at": "2026-04-02",
+      "status": "active"
+    },
+    {
+      "source": "err:函数定义域-529f5ee4fd",
+      "target": "kp:导数应用-37178b9b46",
+      "relation": "corresponds_to",
+      "occurrences": 1,
+      "strength": 0.48,
+      "updated_at": "2026-04-02",
+      "status": "active"
+    },
+    {
+      "source": "err:函数定义域-529f5ee4fd",
+      "target": "kp:解题规范-0dba496f1a",
+      "relation": "corresponds_to",
+      "occurrences": 1,
+      "strength": 0.48,
+      "updated_at": "2026-04-02",
+      "status": "active"
+    },
+    {
+      "source": "err:函数定义域-529f5ee4fd",
+      "target": "kp:函数定义域-529f5ee4fd",
+      "relation": "corresponds_to",
+      "occurrences": 1,
+      "strength": 0.48,
+      "updated_at": "2026-04-10",
+      "status": "active"
+    },
+    {
+      "source": "err:分类讨论完整性-8bee513311",
+      "target": "kp:分类讨论思想-ad2347d512",
+      "relation": "corresponds_to",
+      "occurrences": 1,
+      "strength": 0.48,
+      "updated_at": "2026-04-10",
+      "status": "active"
+    },
+    {
+      "source": "err:导数应用-单调性-极值-最值-6050c86fb4",
+      "target": "kp:闭区间上函数最值-961a0fa832",
+      "relation": "corresponds_to",
+      "occurrences": 1,
+      "strength": 0.48,
+      "updated_at": "2026-04-10",
+      "status": "active"
+    },
+    {
+      "source": "err:分类讨论完整性-8bee513311",
+      "target": "kp:分类讨论完整性-8bee513311",
+      "relation": "corresponds_to",
+      "occurrences": 1,
+      "strength": 0.48,
+      "updated_at": "2026-04-10",
+      "status": "active"
+    },
+    {
+      "source": "err:导数应用-单调性-极值-最值-6050c86fb4",
+      "target": "kp:闭区间最值判定-ced0424e34",
+      "relation": "corresponds_to",
+      "occurrences": 1,
+      "strength": 0.48,
+      "updated_at": "2026-04-10",
+      "status": "active"
+    },
+    {
+      "source": "err:函数定义域-529f5ee4fd",
+      "target": "kp:逻辑完整性-53f0be6e32",
+      "relation": "corresponds_to",
+      "occurrences": 1,
+      "strength": 0.48,
+      "updated_at": "2026-04-10",
+      "status": "active"
+    },
+    {
+      "source": "err:分类讨论完整性-8bee513311",
+      "target": "kp:分类讨论逻辑-2aed0963c2",
+      "relation": "corresponds_to",
+      "occurrences": 1,
+      "strength": 0.48,
+      "updated_at": "2026-04-10",
+      "status": "active"
+    },
+    {
+      "source": "err:函数定义域-529f5ee4fd",
+      "target": "kp:函数定义域的结构化求解-a25df1c181",
+      "relation": "corresponds_to",
+      "occurrences": 1,
+      "strength": 0.48,
+      "updated_at": "2026-04-10",
+      "status": "active"
+    },
+    {
+      "source": "err:导数应用-单调性-极值-最值-6050c86fb4",
+      "target": "kp:闭区间上函数最值的规范流程-287b2d8cc6",
+      "relation": "corresponds_to",
+      "occurrences": 1,
+      "strength": 0.48,
+      "updated_at": "2026-04-10",
+      "status": "active"
+    },
+    {
+      "source": "err:分类讨论完整性-8bee513311",
+      "target": "kp:含参分类讨论逻辑-673ca9bd86",
+      "relation": "corresponds_to",
+      "occurrences": 1,
+      "strength": 0.48,
+      "updated_at": "2026-04-10",
+      "status": "active"
+    },
+    {
+      "source": "err:函数定义域-529f5ee4fd",
+      "target": "kp:对数定义域-e0a68732ad",
+      "relation": "corresponds_to",
+      "occurrences": 1,
+      "strength": 0.48,
+      "updated_at": "2026-04-10",
+      "status": "active"
+    },
+    {
+      "source": "err:函数定义域-529f5ee4fd",
+      "target": "kp:分段函数定义条件-224757e9a3",
+      "relation": "corresponds_to",
+      "occurrences": 1,
+      "strength": 0.48,
+      "updated_at": "2026-04-10",
+      "status": "active"
+    },
+    {
+      "source": "err:对数函数本质理解-e2d7013f63",
+      "target": "kp:对数函数图像-5f07b689f5",
+      "relation": "corresponds_to",
+      "occurrences": 1,
+      "strength": 0.48,
+      "updated_at": "2026-04-10",
+      "status": "active"
+    },
+    {
+      "source": "err:对数函数本质理解-e2d7013f63",
+      "target": "kp:函数单调性判定-1d9f02467a",
+      "relation": "corresponds_to",
+      "occurrences": 1,
+      "strength": 0.48,
+      "updated_at": "2026-04-10",
+      "status": "active"
+    },
+    {
+      "source": "err:函数定义域-529f5ee4fd",
+      "target": "kp:不等式求解-49f9f5bb65",
+      "relation": "corresponds_to",
+      "occurrences": 1,
+      "strength": 0.48,
+      "updated_at": "2026-04-10",
+      "status": "active"
+    },
+    {
+      "source": "err:函数定义域-529f5ee4fd",
+      "target": "kp:对数函数性质-3e5a690f63",
+      "relation": "corresponds_to",
+      "occurrences": 1,
+      "strength": 0.48,
+      "updated_at": "2026-04-10",
+      "status": "active"
+    },
+    {
+      "source": "err:分类讨论完整性-8bee513311",
+      "target": "kp:含参分类讨论-ffa8e581b2",
+      "relation": "corresponds_to",
+      "occurrences": 1,
+      "strength": 0.48,
+      "updated_at": "2026-04-10",
+      "status": "active"
+    },
+    {
+      "source": "err:导数应用-单调性-极值-最值-6050c86fb4",
+      "target": "kp:闭区间最值求解-3355b4edd9",
+      "relation": "corresponds_to",
+      "occurrences": 1,
+      "strength": 0.48,
+      "updated_at": "2026-04-10",
+      "status": "active"
+    },
+    {
+      "source": "err:函数定义域-529f5ee4fd",
+      "target": "kp:对数函数本质理解-e2d7013f63",
+      "relation": "corresponds_to",
+      "occurrences": 1,
+      "strength": 0.48,
+      "updated_at": "2026-04-10",
+      "status": "active"
+    },
+    {
+      "source": "err:对数函数本质理解-e2d7013f63",
+      "target": "kp:对数函数本质理解-e2d7013f63",
+      "relation": "corresponds_to",
+      "occurrences": 1,
+      "strength": 0.48,
+      "updated_at": "2026-04-10",
+      "status": "active"
+    },
+    {
+      "source": "err:函数定义域-529f5ee4fd",
+      "target": "kp:函数定义域综合判断-bc857378da",
+      "relation": "corresponds_to",
+      "occurrences": 1,
+      "strength": 0.48,
+      "updated_at": "2026-04-10",
+      "status": "active"
+    },
+    {
+      "source": "err:分类讨论完整性-8bee513311",
+      "target": "kp:含参分类讨论完整性-ebca5baccc",
+      "relation": "corresponds_to",
+      "occurrences": 1,
+      "strength": 0.48,
+      "updated_at": "2026-04-10",
+      "status": "active"
+    },
+    {
+      "source": "err:导数应用-单调性-极值-最值-6050c86fb4",
+      "target": "kp:闭区间最值规范流程-10f85c8cb5",
+      "relation": "corresponds_to",
+      "occurrences": 1,
+      "strength": 0.48,
+      "updated_at": "2026-04-10",
+      "status": "active"
+    },
+    {
+      "source": "err:函数定义域-529f5ee4fd",
+      "target": "kp:对数函数定义域-3d5f210268",
+      "relation": "corresponds_to",
+      "occurrences": 1,
+      "strength": 0.48,
+      "updated_at": "2026-04-11",
+      "status": "active"
+    },
+    {
+      "source": "err:函数定义域-529f5ee4fd",
+      "target": "kp:含参不等式求解-392db4d4ea",
+      "relation": "corresponds_to",
+      "occurrences": 1,
+      "strength": 0.48,
+      "updated_at": "2026-04-11",
+      "status": "active"
+    },
+    {
+      "source": "err:函数定义域-529f5ee4fd",
+      "target": "kp:集合交并补-08bc11f8c8",
+      "relation": "corresponds_to",
+      "occurrences": 1,
+      "strength": 0.48,
+      "updated_at": "2026-04-11",
+      "status": "active"
+    },
+    {
+      "source": "err:函数定义域-529f5ee4fd",
+      "target": "kp:函数定义域综合求法-6d57084518",
+      "relation": "corresponds_to",
+      "occurrences": 1,
+      "strength": 0.48,
+      "updated_at": "2026-04-11",
+      "status": "active"
+    },
+    {
+      "source": "err:导数应用-单调性-极值-最值-6050c86fb4",
+      "target": "kp:闭区间连续函数最值-26c3731c92",
+      "relation": "corresponds_to",
+      "occurrences": 1,
+      "strength": 0.48,
+      "updated_at": "2026-04-11",
+      "status": "active"
+    },
+    {
+      "source": "err:导数应用-单调性-极值-最值-6050c86fb4",
+      "target": "kp:导数临界点识别-69712529f0",
+      "relation": "corresponds_to",
+      "occurrences": 1,
+      "strength": 0.48,
+      "updated_at": "2026-04-11",
+      "status": "active"
+    },
+    {
+      "source": "err:函数定义域-529f5ee4fd",
+      "target": "kp:对数函数定义域三要素-4a2b7650b5",
+      "relation": "corresponds_to",
+      "occurrences": 1,
+      "strength": 0.48,
+      "updated_at": "2026-04-12",
+      "status": "active"
+    },
+    {
+      "source": "err:分类讨论完整性-8bee513311",
+      "target": "kp:定义域求交集的可视化执行-c2d42eb535",
+      "relation": "corresponds_to",
+      "occurrences": 1,
+      "strength": 0.48,
+      "updated_at": "2026-04-12",
+      "status": "active"
+    },
+    {
+      "source": "err:分类讨论完整性-8bee513311",
+      "target": "kp:含参二次函数分类讨论框架-f1488cfa58",
+      "relation": "corresponds_to",
+      "occurrences": 1,
+      "strength": 0.48,
+      "updated_at": "2026-04-12",
+      "status": "active"
+    },
+    {
+      "source": "err:导数应用-单调性-极值-最值-6050c86fb4",
+      "target": "kp:闭区间最值候选点表格法-91d4797175",
+      "relation": "corresponds_to",
+      "occurrences": 1,
+      "strength": 0.48,
+      "updated_at": "2026-04-12",
+      "status": "active"
+    },
+    {
+      "source": "err:分类讨论完整性-8bee513311",
+      "target": "kp:三色笔法-4ac9690ce7",
+      "relation": "corresponds_to",
+      "occurrences": 1,
+      "strength": 0.48,
+      "updated_at": "2026-04-13",
+      "status": "active"
+    },
+    {
+      "source": "err:分类讨论完整性-8bee513311",
+      "target": "kp:交集可视化-3c61e98575",
+      "relation": "corresponds_to",
+      "occurrences": 1,
+      "strength": 0.48,
+      "updated_at": "2026-04-13",
+      "status": "active"
+    },
+    {
+      "source": "err:分类讨论完整性-8bee513311",
+      "target": "kp:参数突变清单-267993de7c",
+      "relation": "corresponds_to",
+      "occurrences": 1,
+      "strength": 0.48,
+      "updated_at": "2026-04-13",
+      "status": "active"
+    },
+    {
+      "source": "err:分类讨论完整性-8bee513311",
+      "target": "kp:分段函数意识-2441c1ba5b",
+      "relation": "corresponds_to",
+      "occurrences": 1,
+      "strength": 0.48,
+      "updated_at": "2026-04-13",
+      "status": "active"
+    },
+    {
+      "source": "err:导数应用-单调性-极值-最值-6050c86fb4",
+      "target": "kp:表格法闭环输出-54eb1003d5",
+      "relation": "corresponds_to",
+      "occurrences": 1,
+      "strength": 0.48,
+      "updated_at": "2026-04-13",
+      "status": "active"
+    },
+    {
+      "source": "err:导数应用-单调性-极值-最值-6050c86fb4",
+      "target": "kp:最值表述规范-aaa5afd361",
+      "relation": "corresponds_to",
+      "occurrences": 1,
+      "strength": 0.48,
+      "updated_at": "2026-04-13",
+      "status": "active"
+    },
+    {
+      "source": "err:反例归因绑定定义-40566b492a",
+      "target": "kp:反例归因绑定定义-40566b492a",
+      "relation": "corresponds_to",
+      "occurrences": 1,
+      "strength": 0.48,
+      "updated_at": "2026-04-13",
+      "status": "active"
+    },
+    {
+      "source": "err:反例归因绑定定义-40566b492a",
+      "target": "kp:概念精确性-66ccdbad44",
+      "relation": "corresponds_to",
+      "occurrences": 1,
+      "strength": 0.48,
+      "updated_at": "2026-04-13",
+      "status": "active"
+    }
+  ],
+  "archived_nodes": [
+    {
+      "id": "err:数形结合不足-fb3b62d3af",
+      "type": "error_pattern",
+      "label": "数形结合不足",
+      "error_count": 1,
+      "time_points": [
+        "2026-04-02"
+      ],
+      "examples": [],
+      "status": "archived",
+      "severity": 0.5,
+      "repeated": false,
+      "first_seen": "2026-04-02",
+      "last_seen": "2026-04-02",
+      "notes": "零点问题未充分利用图像分析",
+      "related_knowledge_points": [],
+      "classic_example": "判断方程根个数仅代数推导未画图",
+      "correction_suggestions": [
+        "零点问题先画草图",
+        "特殊点函数值标注"
+      ],
+      "display_size": 80.34
+    }
+  ],
+  "focus_node_ids": [
+    "err:函数定义域-529f5ee4fd",
+    "err:分类讨论完整性-8bee513311",
+    "err:导数应用-单调性-极值-最值-6050c86fb4",
+    "err:构造函数法-ddd79b1b30",
+    "err:对数函数本质理解-e2d7013f63",
+    "err:代数基础运算-9e5c7bf289",
+    "err:反例归因绑定定义-40566b492a",
+    "err:恒成立问题-96616dcc39"
+  ],
+  "stats": {
+    "active": 10,
+    "candidate": 0,
+    "archived": 1
+  }
+}

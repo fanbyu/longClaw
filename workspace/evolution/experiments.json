@@ -1,0 +1,15 @@
+[
+  {
+    "name": "ab_test_clarity_improvement",
+    "description": "清晰度改进 A/B 测试",
+    "control_group": "standard_prompt",
+    "experimental_group": "enhanced_prompt",
+    "status": "completed",
+    "timestamp": "2026-04-10T15:10:17.121327",
+    "id": "exp_1",
+    "results": {
+      "improvement": "15%"
+    },
+    "completed_at": "2026-04-10T15:10:17.128329"
+  }
+]

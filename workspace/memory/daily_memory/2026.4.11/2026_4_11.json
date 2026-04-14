@@ -1,0 +1,220 @@
+{
+  "date": "2026-04-11",
+  "high_risk_knowledge_points": [
+    {
+      "label": "对数定义域",
+      "risk": 0.92,
+      "mastery": 0.32,
+      "importance": 0.95,
+      "notes": "底数与真数均含参时联立易漏解（如 log_{x−1}(x²−4) 中 x−1 ≠ 1 常被忽略）",
+      "last_seen": "2026-04-11",
+      "examples": [
+        "log_{x−1}(x²−4)",
+        "log_{a}(x−b)"
+      ],
+      "prerequisites": [
+        "指数运算",
+        "函数基本概念"
+      ],
+      "similar_points": [
+        "含参对数底数讨论",
+        "真数恒正条件"
+      ],
+      "contains_points": [
+        "底数>0且≠1",
+        "真数>0"
+      ],
+      "related_points": [
+        "分式定义域",
+        "根式定义域"
+      ]
+    },
+    {
+      "label": "函数定义域综合判断",
+      "risk": 0.87,
+      "mastery": 0.33,
+      "importance": 0.95,
+      "notes": "分式+根式+对数混合题中，交集取法不熟练，数轴标错或遗漏区间",
+      "last_seen": "2026-04-11",
+      "examples": [
+        "f(x)=√(x−1)/(x−2)+ln(3−x)",
+        "g(x)=1/(x²−4)+log₂(x+1)+√(5−x)"
+      ],
+      "prerequisites": [
+        "不等式求解",
+        "集合表示法"
+      ],
+      "similar_points": [
+        "多条件交集处理",
+        "隐含限制识别"
+      ],
+      "contains_points": [
+        "分式分母≠0",
+        "偶次根式被开方≥0",
+        "对数真数>0且底数合规"
+      ],
+      "related_points": [
+        "分段函数定义域",
+        "复合函数定义域"
+      ]
+    },
+    {
+      "label": "含参分类讨论完整性",
+      "risk": 0.80,
+      "mastery": 0.42,
+      "importance": 0.90,
+      "notes": "a=0识别能力提升，但Δ=0、底数=1等其他临界点仍易漏",
+      "last_seen": "2026-04-11",
+      "examples": [
+        "f(x)=ax²+2x−1",
+        "h(x)=log_{a}x"
+      ],
+      "prerequisites": [
+        "参数影响函数形态",
+        "临界点识别"
+      ],
+      "similar_points": [
+        "a=0退化情形",
+        "判别式Δ=0边界"
+      ],
+      "contains_points": [
+        "找全临界参数值",
+        "分段验证每段单调性/符号"
+      ],
+      "related_points": [
+        "二次函数开口方向讨论",
+        "导数符号变号分析"
+      ]
+    },
+    {
+      "label": "闭区间最值规范流程",
+      "risk": 0.76,
+      "mastery": 0.37,
+      "importance": 0.85,
+      "notes": "‘候选点表格法’已知，但执行中端点常未填入或未比较",
+      "last_seen": "2026-04-11",
+      "examples": [
+        "f(x)=x²−4x+3在[0,3]上最值",
+        "f(x)=2x³−3x²−12x+1在[−2,3]上最值"
+      ],
+      "prerequisites": [
+        "导数求极值",
+        "函数单调性"
+      ],
+      "similar_points": [
+        "开区间最值误区",
+        "不可导点遗漏"
+      ],
+      "contains_points": [
+        "列出所有候选点（驻点+不可导点+端点）",
+        "代入比较"
+      ],
+      "related_points": [
+        "极值点判定",
+        "端点效应"
+      ]
+    }
+  ],
+  "high_frequency_error_types": [
+    {
+      "label": "忽略对数底数的双重限制",
+      "severity": 0.95,
+      "repeated": true,
+      "notes": "纠正：每写一个含参底数，立即检查 a>0 ∧ a≠1 —— 用双条件框强制标注",
+      "last_seen": "2026-04-11",
+      "classic_example": "log_{x−1}(x²−4)中漏判 x−1 ≠ 1",
+      "examples": [
+        "log_{a}(x−b)中未解 a≠1",
+        "log_{x+1}(x²−1)中未要求 x+1≠1"
+      ],
+      "related_knowledge_points": [
+        "对数定义域"
+      ],
+      "similar_errors": [
+        "遗漏真数恒正约束",
+        "底数单调性误判"
+      ],
+      "correction_suggestions": [
+        "口诀：底真双限——底>0且≠1，真>0",
+        "画双条件框图强制检查"
+      ]
+    },
+    {
+      "label": "定义域条件遗漏",
+      "severity": 0.92,
+      "repeated": true,
+      "notes": "纠正：三色笔法必须落实到纸面：红—分母≠0，蓝—根式≥0，绿—对数底真双限",
+      "last_seen": "2026-04-11",
+      "classic_example": "f(x)=√(x−1)/(x−2)+ln(3−x)中漏x≠2",
+      "examples": [
+        "f(x)=1/(x²−4)+log₂(x+1)",
+        "g(x)=√(x²−9)/log₃(x−2)"
+      ],
+      "related_knowledge_points": [
+        "函数定义域综合判断",
+        "对数定义域"
+      ],
+      "similar_errors": [
+        "值域误作定义域",
+        "定义域与有意义混淆"
+      ],
+      "correction_suggestions": [
+        "解题第一步：用红笔单独框出定义域",
+        "每类限制（分式/根式/对数）逐条列出并联立"
+      ]
+    },
+    {
+      "label": "分类讨论遗漏临界参数",
+      "severity": 0.86,
+      "repeated": true,
+      "notes": "纠正：建立‘参数突变清单’并画数轴，标出所有使函数类别/定义/单调性突变的值",
+      "last_seen": "2026-04-11",
+      "classic_example": "讨论f(x)=ax²+2x−1单调性时未考虑a=0导致退化为一次函数",
+      "examples": [
+        "h(x)=log_{a}x中未分0<a<1和a>1",
+        "f(x)=a·2^x+bx+c中未考虑a=0或b=0"
+      ],
+      "related_knowledge_points": [
+        "含参分类讨论完整性"
+      ],
+      "similar_errors": [
+        "忽略分母为零情形",
+        "未讨论绝对值内部正负"
+      ],
+      "correction_suggestions": [
+        "列出所有使表达式性质突变的参数值（如a=0、Δ=0、底数=1）",
+        "用数轴标出临界点再分段"
+      ]
+    },
+    {
+      "label": "闭区间最值忽略端点",
+      "severity": 0.83,
+      "repeated": true,
+      "notes": "纠正：表格必含三列：x值｜f(x)值｜备注（驻点/端点/不可导），端点不可省略",
+      "last_seen": "2026-04-11",
+      "classic_example": "求f(x)=x²−4x+3在[0,3]上最值时只求导得x=2，未代入x=0和x=3比较",
+      "examples": [
+        "f(x)=2x³−3x²−12x+1在[−2,3]上最值",
+        "f(x)=sinx在[0,π]上最值"
+      ],
+      "related_knowledge_points": [
+        "闭区间最值规范流程"
+      ],
+      "similar_errors": [
+        "开区间误用端点",
+        "极值点未验证二阶导"
+      ],
+      "correction_suggestions": [
+        "强制手写候选点表格：x₁,x₂,...,a,b",
+        "口诀：最值必在‘极值点+端点’中产生"
+      ]
+    }
+  ],
+  "learning_status_summary": "延续‘知其然但易失严谨性’阶段：定义域完整性仍是核心瓶颈；对数定义域错误率仍高（尤其底数含参情形）；a=0临界讨论意识初显但尚未形成条件反射；闭区间最值已能列出候选点，但端点代入常被跳过。",
+  "tomorrow_study_suggestions": [
+    "【三色笔法实战】完成5道混合定义域题（含至少2道对数含参），严格按红/蓝/绿三色标注各约束，并手写交集过程",
+    "【a=0专项】重做3道含参二次函数题，每道题在解答前先手写‘参数突变清单’（含a=0, Δ=0, 对称轴位置等）",
+    "【候选点表格】限时完成3道闭区间最值题，强制使用四行表格：x₁, x₂, a, b → f(x₁), f(x₂), f(a), f(b) → 比较 → 结论",
+    "【口诀默写】默写‘底真双限’四字口诀 + 三要素（底>0, 底≠1, 真>0）+ 各举1个反例（log₋₂(4), log₁(5), log₂(−1)）"
+  ]
+}
